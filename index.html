@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bogusław Schaeffer | Aktor Instrumentalny</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        :root { --accent: #e11d48; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fcfcfc;
+            -webkit-font-smoothing: antialiased;
+        }
+        .serif { font-family: 'Playfair Display', serif; }
+        .lang-en { display: none; }
+        .hero-gradient {
+            background: linear-gradient(165deg, #0f172a 0%, #1e293b 100%);
+        }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            background-color: rgba(255, 255, 255, 0.85);
+        }
+        @media (max-width: 640px) {
+            .mobile-h1 { font-size: 2.75rem !important; line-height: 1.1 !important; }
+        }
+    </style>
+</head>
+<body class="text-slate-900 overflow-x-hidden">
+
+    <!-- Nawigacja -->
+    <nav class="fixed top-0 w-full z-50 glass-nav border-b border-slate-100 py-3 px-4 md:px-8 flex justify-between items-center">
+        <div class="text-lg md:text-xl font-black tracking-tighter uppercase">
+            Schaeffer<span class="text-rose-600">.</span>Lab
+        </div>
+        <button id="langToggle" class="bg-slate-900 text-white px-4 py-2 rounded-full text-[10px] md:text-xs font-bold hover:bg-rose-600 transition-all uppercase tracking-widest shadow-lg active:scale-95">
+            PL / EN
+        </button>
+    </nav>
+
+    <!-- Sekcja Hero -->
+    <header class="relative min-h-[85vh] pt-20 flex items-center justify-center overflow-hidden text-white hero-gradient px-6">
+        <!-- Dekoracyjne tło a'la partytura graficzna -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <path d="M0,20 L100,20 M0,40 L100,40 M0,60 L100,60 M0,80 L100,80" stroke="white" stroke-width="0.05"/>
+                <circle cx="20" cy="30" r="1" fill="white"/>
+                <rect x="70" y="55" width="15" height="2" fill="white" opacity="0.5"/>
+                <path d="M10,10 Q50,90 90,10" fill="none" stroke="white" stroke-width="0.1" stroke-dasharray="1 2"/>
+            </svg>
+        </div>
+        
+        <div class="relative z-10 text-center max-w-4xl">
+            <span class="inline-block bg-rose-600 text-[10px] font-bold px-4 py-1.5 rounded-full uppercase tracking-[0.3em] mb-8 shadow-xl">
+                Avant-Garde Theater
+            </span>
+            <h1 class="mobile-h1 text-5xl md:text-8xl font-black mb-6 leading-none uppercase tracking-tighter">
+                Bogusław <br>
+                <span class="text-rose-600">Schaeffer</span>
+            </h1>
+            <p class="lang-pl text-lg md:text-2xl font-light tracking-wide italic serif max-w-2xl mx-auto opacity-90 leading-relaxed">
+                "Teatr to miejsce, gdzie instrumentem jest człowiek, a partyturą jego obecność."
+            </p>
+            <p class="lang-en text-lg md:text-2xl font-light tracking-wide italic serif max-w-2xl mx-auto opacity-90 leading-relaxed">
+                "Theater is a place where the instrument is the human, and the score is their presence."
+            </p>
+            
+            <div class="mt-12">
+                <a href="#tis-mw2" class="inline-block bg-white text-slate-900 px-10 py-4 rounded-xl font-bold uppercase text-[11px] tracking-widest hover:bg-rose-600 hover:text-white transition-all shadow-2xl active:scale-95">
+                    <span class="lang-pl">Zobacz Partyturę TIS MW2</span>
+                    <span class="lang-en">View TIS MW2 Score</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- O Aktorze Instrumentalnym -->
+    <section class="py-16 md:py-24 px-6 max-w-5xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-start">
+            <div>
+                <h2 class="text-3xl md:text-4xl font-black mb-6 border-l-8 border-rose-600 pl-4 uppercase tracking-tighter italic">
+                    <span class="lang-pl">Aktor <br>Instrumentalny</span>
+                    <span class="lang-en">The <br>Instrumental Actor</span>
+                </h2>
+                <div class="lang-pl space-y-6 text-slate-600 leading-relaxed text-base md:text-lg">
+                    <p>Wizja Schaeffera rewolucjonizuje warsztat aktorski. Wykonawca nie "gra" w tradycyjnym sensie – on <strong>realizuje partyturę</strong>. Każdy gest, pauza i dźwięk mają swoją precyzyjną wagę muzyczną.</p>
+                    <p class="bg-slate-50 p-4 border-r-4 border-rose-600 italic">Dla studenta oznacza to przejście od psychologii do czystej, fizycznej i dźwiękowej formy ekspresji.</p>
+                </div>
+                <div class="lang-en space-y-6 text-slate-600 leading-relaxed text-base md:text-lg">
+                    <p>Schaeffer's vision revolutionizes the acting craft. The performer doesn't "act" in the traditional sense – they <strong>execute a score</strong>. Every gesture, pause, and sound has its precise musical weight.</p>
+                    <p class="bg-slate-50 p-4 border-r-4 border-rose-600 italic">For a student, this means a shift from psychology to pure physical and sonic form of expression.</p>
+                </div>
+            </div>
+            
+            <div class="space-y-4">
+                <div class="bg-white border border-slate-100 p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                    <h3 class="font-black text-rose-600 uppercase text-xs tracking-widest mb-2">Technika / Technique</h3>
+                    <p class="text-sm text-slate-500">
+                        <span class="lang-pl">Odrzucenie "przeżywania" na rzecz matematycznej precyzji ruchu.</span>
+                        <span class="lang-en">Rejecting "emotional experience" in favor of mathematical movement precision.</span>
+                    </p>
+                </div>
+                <div class="bg-white border border-slate-100 p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                    <h3 class="font-black text-rose-600 uppercase text-xs tracking-widest mb-2">Głos / Voice</h3>
+                    <p class="text-sm text-slate-500">
+                        <span class="lang-pl">Głos jako instrument dęty – liczy się barwa, wysokość i rytm, nie tylko treść.</span>
+                        <span class="lang-en">Voice as a wind instrument – timbre, pitch, and rhythm matter as much as content.</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sekcja TIS MW2 -->
+    <section id="tis-mw2" class="bg-slate-900 text-white py-20 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="mb-10 opacity-30">
+                <svg width="60" height="60" viewBox="0 0 24 24" class="mx-auto" fill="none" stroke="currentColor" stroke-width="1">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                </svg>
+            </div>
+            <h2 class="text-4xl md:text-5xl font-black mb-6 uppercase tracking-tighter serif italic">TIS MW2</h2>
+            <div class="lang-pl text-slate-400 mb-10 text-base md:text-lg space-y-4">
+                <p><strong>Kompozycja sceniczna</strong> (1972) dla aktora, mima, tancerki i 5 muzyków.</p>
+                <p>To nie jest zwykły scenariusz – to labirynt sytuacji, które wymagają od wykonawców najwyższego stopnia skupienia i sprawności instrumentalnej.</p>
+            </div>
+            <div class="lang-en text-slate-400 mb-10 text-base md:text-lg space-y-4">
+                <p><strong>Stage composition</strong> (1972) for actor, mime, ballerina, and 5 musicians.</p>
+                <p>This is not a regular script – it is a labyrinth of situations requiring the highest degree of focus and instrumental skill from the performers.</p>
+            </div>
+            
+            <a href="https://drive.google.com/file/d/1VxMQe7ZYhMu0FHrBx2zQx_t6v9YGKaGL/view?usp=drivesdk" target="_blank" class="inline-flex items-center justify-center gap-4 bg-rose-600 hover:bg-rose-500 text-white px-8 py-5 rounded-2xl font-black uppercase text-xs md:text-sm tracking-widest transition-all shadow-xl hover:-translate-y-1 active:scale-95 w-full md:w-auto">
+                <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg>
+                <span class="lang-pl">Otwórz Pełną Partyturę</span>
+                <span class="lang-en">Open Full Score</span>
+            </a>
+            
+            <p class="mt-8 text-[10px] text-slate-500 uppercase tracking-widest">
+                <span class="lang-pl">PWM Edition | Archiwum Bogusława Schaeffera</span>
+                <span class="lang-en">PWM Edition | Bogusław Schaeffer Archive</span>
+            </p>
+        </div>
+    </section>
+
+    <!-- Stopka -->
+    <footer class="py-16 px-6 bg-white border-t border-slate-100 text-center">
+        <div class="max-w-6xl mx-auto">
+            <div class="mb-8 flex justify-center gap-2">
+                <div class="w-2 h-2 rounded-full bg-slate-200"></div>
+                <div class="w-2 h-2 rounded-full bg-rose-600"></div>
+                <div class="w-2 h-2 rounded-full bg-slate-200"></div>
+            </div>
+            <p class="text-[11px] font-black uppercase tracking-[0.3em] text-slate-400">
+                Education Resource for Acting Students
+            </p>
+            <p class="text-[10px] text-slate-300 mt-4 italic">
+                &copy; 2024 Schaeffer.MW2 | Inspirowane twórczością MW2
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        const langBtn = document.getElementById('langToggle');
+        const plElements = document.querySelectorAll('.lang-pl');
+        const enElements = document.querySelectorAll('.lang-en');
+        let currentLang = 'pl';
+
+        function updateLang() {
+            if (currentLang === 'pl') {
+                plElements.forEach(el => el.style.display = 'block');
+                enElements.forEach(el => el.style.display = 'none');
+            } else {
+                plElements.forEach(el => el.style.display = 'none');
+                enElements.forEach(el => el.style.display = 'block');
+            }
+        }
+
+        langBtn.addEventListener('click', () => {
+            currentLang = currentLang === 'pl' ? 'en' : 'pl';
+            updateLang();
+        });
+
+        // Start
+        updateLang();
+    </script>
+</body>
+</html>
